@@ -34,8 +34,7 @@ All materials are based on open educational sources and personal practice.
 ---
 
 **Курс обучения:**  
-🎓 [Stepik — *Тестирование ПО с нуля. Теория + Практика. Уровень BASIC*](https://stepik.org/users/483341705/teach)  
-Автор курса — **Artsiom Rusau**
+🎓 [Artsiom Rusau — *Тестирование ПО с нуля. Теория + Практика. Уровень BASIC*](https://stepik.org/users/483341705/teach)
 
 ---
 
