@@ -10,12 +10,6 @@ All materials are based on open educational sources and personal practice.
 
 ---
 
-## 🗂️ Навигация / Navigation
-
-
-
----
-
 ## 📚 Источники и материалы / Sources <a name="sources"></a>
 
 **Основные образовательные ресурсы и литература:**
